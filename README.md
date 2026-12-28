@@ -13,7 +13,8 @@ There are also filters for the ticker, side, and date range. It's written in pla
 * **Longs vs. shorts:** trades, win rate, expectancy, total R, and P&L for each side
 * **Records:** the best and worst trades by R and by dollars
 * **By ticker:** trades, win rate, total R, and P&L per ticker, sorted by total R
- 
+
+Open report.txt in a monospaced font (e.g. Consolas or Courier New) so the columns line up.
 Stats that can't be calculated for a group (for example, an average loss when a group has no losing trades) show as `n/a` instead of causing an error.
  
 ## Folder structure
